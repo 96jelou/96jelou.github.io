@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">My Portfolio</h2>
+        <ul id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li id="auth-link"><a href="#" id="auth-action" onclick="openLogin()">Login</a></li>
+            <li id="welcome-container" style="display:none"><span id="welcome-text"></span></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" class="hidden">
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm Jelou!</h1>
+            <h2>A Student in Caraga State University Cabadbaran Campus</h2>
+            <h3>Welcome to my portfolio website.</h3>
+        </div>
+    </section>
+
+    <section id="about" class="glass">
+        <h2>About Me</h2>
+        <p>I’m a passionate person who loves watching films, read poetries and play online games.</p>
+    </section>
+
+    <section id="contact" class="glass">
+        <h2>Contacts:</h2>
+        <li><strong>96jelou@gmail.com</strong>
+        <li><strong>+63 951 128 5248</strong>
+        <li><strong>Facebook: Jelou Lucagbo</strong>
+        <li><strong>Instagram: @69jelou</strong>
+    </section>
+    </main>
+
+    <!-- Login/Register Popup -->
+    <div id="auth-popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+
+            <h2 id="popup-title">Login</h2>
+
+            <input id="username" type="text" placeholder="Username" />
+            <input id="password" type="password" placeholder="Password" />
+            <input id="confirm-password" type="password" placeholder="Confirm Password" style="display:none" />
+            <p id="auth-message" style="color:red; min-height:18px;margin-top:8px"></p>
+
+            <button id="popup-btn" onclick="login()">Login</button>
+
+            <p id="toggle-auth">
+                Don't have an account? 
+                <a href="#" onclick="switchToRegister()">Register</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

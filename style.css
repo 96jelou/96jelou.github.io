@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url("jilo.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+nav {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+#main-content.hidden { display: none; }
+#hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.glass {
+    margin: 60px;
+    padding: 40px;
+    background: rgba(255,255,255,0.25);
+    color: white;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: rgba(255,255,255,0.2);
+    padding-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+.disabled { opacity: 0.6; pointer-events: none; }
+
+.popup-content {
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+}
+
+.popup-content input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.popup-content button {
+    width: 100%;
+    padding: 12px;
+    background: #6d28d9;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.close {
+    position: absolute;
+    right: 10px;
+    top: 6px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #333;
+}
+
+.popup-content p { margin: 6px 0; }
+
+#welcome-container { color: #fff; font-weight: 600 }
+
+@media (max-width: 520px) {
+    .popup-content { width: 92%; }
+    nav { padding: 12px 18px; }
+}
+    
